@@ -1,0 +1,20 @@
+# Build artifacts (keep strictly on D:)
+/target/
+/src-tauri/target/
+/dist/
+/node_modules/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Local release outputs & test sandboxes
+/release/
+/*.zip
+/SHA256SUMS.txt
+/tmp/
+
+# Internal dev notes with local paths
+/PROJECT_CONTEXT.md

@@ -1,0 +1,7 @@
+# Preserve exact bytes & line endings for SHA-256 verified payload files
+payload/** -text
+*.webm binary
+*.ico binary
+*.png binary
+*.dll binary
+*.gfx binary

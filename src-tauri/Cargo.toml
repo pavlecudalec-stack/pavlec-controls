@@ -1,0 +1,30 @@
+[package]
+name = "pavlec-controls"
+version = "0.1.0"
+description = "PAVLEC Controls — Native PC Controls Manager (TrueKeys Studio) for GTA VI"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[lib]
+name = "pavlec_controls_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tauri = { version = "2", features = ["custom-protocol"] }
+tauri-plugin-dialog = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true
